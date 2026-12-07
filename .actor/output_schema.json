@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Toolstem SEC Filing Intelligence output",
+  "description": "Each run stores one JSON result in the default dataset: the output of the requested SEC tool (filings summary, insider buying signal, institutional flow signal, material events digest, or disclosure comparison).",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "The tool result as JSON items in the default dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
